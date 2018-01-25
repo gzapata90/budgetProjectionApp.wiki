@@ -24,3 +24,12 @@ There are several free online solutions for _tracking_ your finances (looking at
 |Gavin Robertson | rgavinc | gavinrob92@gmail.com  | 
 |Garrett Hoffa | garretthoffa | hoffa@cs.byu.edu
 |Dylan Moh | dylanmoh | dylanmoh94@gmail.com
+
+## Team Deliverables
+1. [Organization Chart]()
+1. [Requirements Document]()
+1. [PERT & Gantt Charts]()
+1. [Architecture & Design Document]()
+1. [Test Plan and Specification]()
+1. [Code Review Performed]()
+1. [Video Report of Project]()
