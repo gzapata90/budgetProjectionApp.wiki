@@ -26,7 +26,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 |Dylan Moh | dylanmoh | dylanmoh94@gmail.com |
 
 ## Team Deliverables
-1. [Organization Chart]()
+1. [Organization Chart](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart)
 1. [Requirements Document]()
 1. [PERT & Gantt Charts]()
 1. [Architecture & Design Document]()
