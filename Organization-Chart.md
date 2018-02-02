@@ -1,0 +1,1 @@
+A chart showing the structure of our organization.
