@@ -1,6 +1,6 @@
 # Organization Chart
 
-![Org Chart](budgetProjectionApp/Org_chart.jpeg)
+![Org Chart](https://github.com/gzapata90/budgetProjectionApp/blob/master/Org_chart.jpeg)
 
 # Role definitions
 
