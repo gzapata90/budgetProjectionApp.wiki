@@ -1,3 +1,12 @@
+## Team Deliverables
+1. [Organization Chart](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart)
+1. [Requirements Document]()
+1. [PERT & Gantt Charts]()
+1. [Architecture & Design Document]()
+1. [Test Plan and Specification]()
+1. [Code Review Performed]()
+1. [Video Report of Project]()
+
 ## Proposal
 This would be a responsive web app (so it looks well on desktop and mobile browsers) where you create can budgets to see balance projections over time. You can create recurrent transactions for expenses (like rent, phone, utilities, dates, subscriptions, miscellaneous) and income (paycheck, freelancing, gifts) -- the user can define all the categories. You can also create multiple accounts to which the transactions will count against (checking, savings, credit card, etc). There are different calendar-like views to easily see the transaction flow of your accounts: week, month, year, and agenda.
 
@@ -13,7 +22,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 [Mint.com](https://mint.com/) - another similar idea with goals
 
 
-## ---------- New List ----------
+## ---------- Team Members ----------
 
 | Name | Github username | Email |
 |------|-----------------|-------|
@@ -25,11 +34,3 @@ There are several free online solutions for _tracking_ your finances (looking at
 |Garrett Hoffa | garretthoffa | hoffa@cs.byu.edu |
 |Dylan Moh | dylanmoh | dylanmoh94@gmail.com |
 
-## Team Deliverables
-1. [Organization Chart](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart)
-1. [Requirements Document]()
-1. [PERT & Gantt Charts]()
-1. [Architecture & Design Document]()
-1. [Test Plan and Specification]()
-1. [Code Review Performed]()
-1. [Video Report of Project]()
