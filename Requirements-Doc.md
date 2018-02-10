@@ -1,5 +1,13 @@
 # Budget Projection App Requirements Document
 
+## Table of Contents
+1. [Product Purpose](#product-purpose)
+1. [Minimum Viable Product](#minimum-viable-product)
+1. [MVP Feature Descriptions](#mvp-Feature-descriptions)
+1. [Additional MVP Feature Enhancements](#additional-mvp-feature-enhancements)
+1. [Additional Features](#additional-features)
+1. [Things the App Will NOT Do](#things-the-app-will-not-do)
+
 ### Product Purpose
 
 The Budget Projection App will be a web application that allows users to register with the system then set up and track their budgets. 
@@ -40,7 +48,7 @@ The minimum viable product (MVP) description below outlines the feature set requ
     1. User can input a goal amount that they would like their account to reach, and the application would predict when the account/budget would reach that point based on recurrent transactions (or tell the user that they need to input recurrent transactions for this feature to work)
 
 
-### Additional Enhancements Desired for MVP Features
+### Additional MVP Feature Enhancements
 
 These enhancements are not prioritized as of yet, in order to account for our lack of knowledge of what we will be capable of accomplishing beyond the MVP this early in the semester.
 
