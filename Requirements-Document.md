@@ -1,5 +1,3 @@
-# Budget Projection App Requirements Document
-
 ## Table of Contents
 1. [Product Purpose](#product-purpose)
 1. [Minimum Viable Product](#minimum-viable-product)
