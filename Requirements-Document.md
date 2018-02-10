@@ -7,7 +7,7 @@
 
 ### Product Purpose
 
-The Budget Projection App will be a web application that allows users to register and set up a budget with transactions and accounts, show projections over time, and setup financial goals and see how to meet them.
+The Budget Projection App will be a web application that allows users to register and set up a budgets with transactions and accounts, show projections over time, and set financial goals and see how to meet them.
 
 ### Minimum Viable Product
 
