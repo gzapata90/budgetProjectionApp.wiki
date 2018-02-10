@@ -1,5 +1,5 @@
 ## Team Deliverables
-1. [Organization Chart](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart)
+1. [Organization Chart and Roles](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart-and-Roles)
 1. [Requirements Document](https://github.com/gzapata90/budgetProjectionApp/wiki/Requirements-Doc)
 1. [PERT & Gantt Charts]()
 1. [Architecture & Design Document]()
@@ -18,11 +18,11 @@ I'm thinking of an angular app for the front-end and a firebase project for the 
 There are several free online solutions for _tracking_ your finances (looking at what's already done) but haven't seen good ones for _projecting_ them (planning/adjusting looking at the future). Plenty of times I've found myself wanting to know how to adjust my budget and how long it would take me to save X amount of money for a purchase. An app like this would help me estimate that more accurately -- we could even throw in optimization algorithms to suggest a schedule for you
 
 ## Similar services
-[Dollarbird.co](https://dollarbird.co/) - looks like what I'm picturing this app like, but isn't nearly as flexible
-[Mint.com](https://mint.com/) - another similar idea with goals
+- [Dollarbird.co](https://dollarbird.co/) - looks like what I'm picturing this app like, but isn't nearly as flexible
+- [Mint.com](https://mint.com/) - another similar idea with goals
 
 
-## ---------- Team Members ----------
+## Team Members
 
 | Name | Github username | Email |
 |------|-----------------|-------|
