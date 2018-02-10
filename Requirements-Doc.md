@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [Product Purpose](#product-purpose)
 1. [Minimum Viable Product](#minimum-viable-product)
-1. [MVP Feature Descriptions](#mvp-Feature-descriptions)
+1. [MVP Feature Descriptions](#mvp-feature-descriptions)
 1. [Additional MVP Feature Enhancements](#additional-mvp-feature-enhancements)
 1. [Additional Features](#additional-features)
 1. [Things the App Will NOT Do](#things-the-app-will-not-do)
@@ -22,6 +22,7 @@ The minimum viable product (MVP) description below outlines the feature set requ
 1. Simple Projections
 1. Simple Goals
 
+[Back to Top](#table-of-contents)
 
 ### MVP Feature Descriptions
 
@@ -47,6 +48,7 @@ The minimum viable product (MVP) description below outlines the feature set requ
 1. Simple Goals
     1. User can input a goal amount that they would like their account to reach, and the application would predict when the account/budget would reach that point based on recurrent transactions (or tell the user that they need to input recurrent transactions for this feature to work)
 
+[Back to Top](#table-of-contents)
 
 ### Additional MVP Feature Enhancements
 
@@ -75,6 +77,8 @@ These enhancements are not prioritized as of yet, in order to account for our la
     1. Users create a goal amount for every category in a budget (instead of just 1 for the entire budget, can either be a spending or savings goal depending on category) and the application will project when that goal would be reached given the past transaction history
     1. When a user defines a goal on a category that has no history (or very little?) the application asks for user input as to when the desired goal date is
 
+[Back to Top](#table-of-contents)
+
 ### Additional Features
 
 1. Reports and Graphs
@@ -87,6 +91,8 @@ These enhancements are not prioritized as of yet, in order to account for our la
     1. Exportable to PDF
 1. Enhance On-boarding of users by creating pre-generated categories/accounts that are typically created by other users
 
+[Back to Top](#table-of-contents)
+
 ### Things the App Will NOT Do
 
 1. Handle 401K or other types of investments/accounts
@@ -94,6 +100,8 @@ These enhancements are not prioritized as of yet, in order to account for our la
 1. Pull data directly from bank accounts
     1. In order to simplify the application, and to increase the users' control we will keep our system independent from their actual money holdings
 1. Hold any actual currency (aka we aren't a bank and never will be)
+
+[Back to Top](#table-of-contents)
 
 ### Team Members
 * Gabriel Zapata
@@ -103,3 +111,5 @@ These enhancements are not prioritized as of yet, in order to account for our la
 * Gavin Robertson
 * Garrett Hoffa
 * Dylan Moh
+
+[Back to Top](#table-of-contents)
