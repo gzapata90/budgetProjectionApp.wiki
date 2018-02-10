@@ -1,6 +1,6 @@
 ## Team Deliverables
 1. [Organization Chart](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart)
-1. [Requirements Document]()
+1. [Requirements Document](https://github.com/gzapata90/budgetProjectionApp/wiki/Requirements-Doc)
 1. [PERT & Gantt Charts]()
 1. [Architecture & Design Document]()
 1. [Test Plan and Specification]()
