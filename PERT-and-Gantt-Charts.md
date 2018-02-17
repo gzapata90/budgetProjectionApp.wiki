@@ -1,1 +1,3 @@
-[Gantt Chart](https://github.com/gzapata90/budgetProjectionApp/blob/master/Gantt%20Chart.pdf "Gantt Chart")
+[Gantt Chart](https://drive.google.com/open?id=1iqYSXfugvpVnbArGBFBBskPkyYngUm6AbyRklGrRfWk)
+
+![Gantt Chart Preview](https://github.com/gzapata90/budgetProjectionApp/blob/master/Gantt%20Chart.jpg)
