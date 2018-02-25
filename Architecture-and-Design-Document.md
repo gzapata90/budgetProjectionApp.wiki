@@ -30,8 +30,7 @@ We decided to use Firebase Firestore as our database for this project because it
 
 
 ### Database Design
-
-
+![](https://github.com/gzapata90/budgetProjectionApp/blob/master/database-design.png)
 Budgets each have a unique budgetID, as well as a unique name. Upon creation, we fill in the creation date. The Description field gives us some information to help the user remember what the budget is about. The uidOfOwner is to allow us to know how it is connected to the user(s). Goal is a field that will hold the current goal amount that has been set for the budget. Goals are what we are trying to help you achieve with the projections. The projections are not stored in the database because they are calculated based on the goal amount and the transactions. 
 
 Accounts are connected to budget and will hold a balance, which is the current amount in the account. The accountID is an identifier for the account, and the description tell us what the account is for.
@@ -73,3 +72,8 @@ This API call will handle removing transactions that has a date in the future, T
 
 DELETE serverURL/budgetID
 This API call will handle removing a budget from the web app and should be called before a user is deleted on the front-end. It will also make sure to remove any account and transaction that is associated with it. This function will take in the budgetID of the budget that you would like to delete and then removes it and all of its subcollections from the database.
+
+
+
+
+Any possible updates to the document can be found [here](https://docs.google.com/document/d/1aKAK2usig-DSk2PJtDqkI7507YwflbxlaPq_BjjRDSM/edit#) .
