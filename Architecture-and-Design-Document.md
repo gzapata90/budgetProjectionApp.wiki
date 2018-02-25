@@ -51,27 +51,35 @@ The server will run on a machine separate from Firebase (where is to be determin
 The different routes are as follows, and each expects an Authorization header containing the firebase token obtained through authentication on the front-end:
 
 POST serverURL/createUser
+
 This will be the API call to handle creating a user for our app. Assuming a valid token was presented, this method will create the initial budget and account for the user and return that information to the front-end.
 
 POST serverURL/budgetID/transaction
+
 This API call will handle the creation of a transaction for a specific budget. This function takes in the post body a transaction object that is defined by the database and adds it to the database.
 
 PUT serverURL/budgetID/goal
+
 This API call handles the changing and setting of a goal. The goal is passed in through the request body and should be a number. BudgetID tells us what budget the goal needs to be applied to.
 
 GET serverURL/budgetID
+
 This API call handles retrieving the budgets information from the database. We will pass in the budget ID and will return the information specific to that budget.
 
 GET serverURL/budgetID/transactions
+
 This API call will handle retrieving all of the transactions for a single budget. It will take in a budgetID and will return all of the transactions for a single budget.
 
 GET serverURL/budgetID/transactionID
+
 This API call will handle retrieving a single transactions info for a budget. It will take in a transaction ID and will return the information for that transaction
 
 DELETE serverURL/budgetID/transactionID
+
 This API call will handle removing transactions that has a date in the future, This function takes in the transaction and budget IDs and removes that transaction from that specific budget.
 
 DELETE serverURL/budgetID
+
 This API call will handle removing a budget from the web app and should be called before a user is deleted on the front-end. It will also make sure to remove any account and transaction that is associated with it. This function will take in the budgetID of the budget that you would like to delete and then removes it and all of its subcollections from the database.
 
 
