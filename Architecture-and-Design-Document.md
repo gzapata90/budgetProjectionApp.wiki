@@ -7,7 +7,7 @@ This document provides an overview of the architecture that will be used in desi
 The app will have two distinct parts and teams working on them: front-end (user interface) and back-end (authentication, functions, and database). The front-end will be implemented utilizing Angular, a JavaScript based framework that also utilizes HTML and CSS. The authentication will be implemented using the authentication service provided by Firebase. The backend will implement a JavaScript RESTful API for various services, including accessing firebase firestore for the database.
 ## Front End Design
 The front end will handle registering users, signing in and out, and deleting users through the Firebase Authentication flow. Angular components will be used to display data and organize the events being displayed to the end user, allowing them to interact with the data in a manner that meets the requirements described in a different document. The primary color of the app will be a darker blue (hex #3577f1), the secondary color will be a slightly lighter blue (hex #38eef1) and the accent color will be a green (hex #42dd8e). The main font used throughout the application will be Lato. We will focus on making the application as intuitive and simple as possible, minimizing the effort needed to navigate through the app.
-
+![](https://github.com/gzapata90/budgetProjectionApp/blob/master/login-image.png)
 
 
 ### Application Flow
