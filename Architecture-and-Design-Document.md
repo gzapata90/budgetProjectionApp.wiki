@@ -16,6 +16,7 @@ Above is a screenshot of our first view, the application login/register page. He
 
 
 ## Back End Design
+![](https://github.com/gzapata90/budgetProjectionApp/blob/master/backend-design.png)
 The back end is being designed using a JavaScript API that is being developed by our team to access our database. We are developing our app to use Google Firebase’s Firestore database. In order to handle security we are also going to use the authentication features that exist for Google Firebase. 
 
 ### Firebase Firestore
