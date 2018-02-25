@@ -2,7 +2,7 @@
 1. [Organization Chart and Roles](https://github.com/gzapata90/budgetProjectionApp/wiki/Organization-Chart-and-Roles)
 1. [Requirements Document](https://github.com/gzapata90/budgetProjectionApp/wiki/Requirements-Document)
 1. [PERT & Gantt Charts](https://github.com/gzapata90/budgetProjectionApp/wiki/PERT-and-Gantt-Charts)
-1. [Architecture & Design Document]()
+1. [Architecture & Design Document](https://github.com/gzapata90/budgetProjectionApp/wiki/Architecture-and-Design-Document)
 1. [Test Plan and Specification]()
 1. [Code Review Performed]()
 1. [Video Report of Project]()
