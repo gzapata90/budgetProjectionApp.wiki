@@ -21,6 +21,7 @@ We will utilize our best judgement in determining how "fast" our application nee
 * Code Minification - serving smaller files, as whitespace is removed
 * Tree Shaking - removing unused code, allowing us to serve even smaller files
 * Uglification - serve even smaller files by doing things such as reducing variable names to as few letters as possible (as each letter is another byte, typically)
+
 Because these steps are provided by Angular in their CLI, we will not test them. Therefore, our main performance testing strategy will be to utilize the Profiler in the developer tools and try to ensure there are no major performance issues. We will also utilize the developer tools Lighthouse Performance audit, in order to give us information on places to possibly improve our performance. To clarify, performance is not a major priority in our application due to its simplicity, but we will make sure that a reasonable level of performance is agreed upon by the team and met by the end of the MVP development phase.
 
 ## Environment Requirements
@@ -75,3 +76,5 @@ All tests described as part of Automated Flows will be run manually until there 
     1. If a user has no recurrent transactions, attempting to input a goal gives them an error informing them that they need recurrent transactions to use this feature (Automated Flow #2)
     2. A user that does have recurrent transactions, is able to input a goal amount for their account (Manual)
         1. Users are able to verify that the given goal date is correct based on the recurrent transactions that have been entered (Manual)
+
+Any additions to the document can be found [here](https://docs.google.com/document/d/1YNjOs2Rl9UfHT-XTrS5djY8nKSw_x1d3nbdygZSYPuk/edit#).
