@@ -37,17 +37,17 @@ Also indicated are the major milestones, namely the first user acceptance test t
 In this section, we will list all the main requirements from the requirements document and how the tests outlined previously will verify that requirement is met. The typical format will be:
 
 1. Major Requirement (From Requirements document, for more details on it view that document)
-  1. Verification Point/User Story (Manual)
-  2. Verification Point/User Story (Automated Flow #X)
-  3. Verification Point…
+    1. Verification Point/User Story (Manual)
+    2. Verification Point/User Story (Automated Flow #X)
+    3. Verification Point…
 
 All tests described as part of Automated Flows will be run manually until there is enough working pieces to justify beginning to create the automated tests.
 
 User Registration/Login
 
 1. A new visitor is able to register (Manual)
-  1. A previous visitor is able to login (Automated Flow #2+)
-  2. A visitor must be logged in to view anything in the application aside form the login/register screens (Automated Flow #1)
+    1. A previous visitor is able to login (Automated Flow #2+)
+    2. A visitor must be logged in to view anything in the application aside form the login/register screens (Automated Flow #1)
 
 Budgets
 Upon registration, a visitor is presented with a screen that shows they have 1 budget that has 1 account and no transactions (Manual)
