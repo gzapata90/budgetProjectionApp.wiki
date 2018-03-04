@@ -43,36 +43,35 @@ In this section, we will list all the main requirements from the requirements do
 
 All tests described as part of Automated Flows will be run manually until there is enough working pieces to justify beginning to create the automated tests.
 
-User Registration/Login
-
-1. A new visitor is able to register (Manual)
+1. User Registration/Login
+    1. A new visitor is able to register (Manual)
     1. A previous visitor is able to login (Automated Flow #2+)
     2. A visitor must be logged in to view anything in the application aside form the login/register screens (Automated Flow #1)
 
-Budgets
-Upon registration, a visitor is presented with a screen that shows they have 1 budget that has 1 account and no transactions (Manual)
-Upon logging in, a visitor is presented with a screen showing the same information they last saw when visiting the site
-If a visitor had created no transactions, they would be shown the same screen as in 2.1 (Automated Flow #2)
-If a visitor had created at least 1 transaction, that transaction is still there upon a return visit (Automated Flow #3)
-Simple Transactions (not recurring yet) are able to be added to the default Budget
-Adding a transaction for the current day correctly adds it and displays it to the user (Automated Flow #3)
-Adding a transaction in the past correctly adds it and displays it to the user (Automated Flow #4)
-Adding a future-dated transaction correctly adds it and distinctly displays it to the user (Automated Flow #5)
-Future-dated transactions are able to be deleted (Automated Flow #5)
-Recurrent Transactions
-Recurrent transactions are able to be created (Manual)
-Recurrent transactions are able to be created, starting in the future (Automated Flow #6)
-Recurrent transactions can be edited
-A single instance can be edited and removed from the recurrence (Manual)
-A new series can be created by editing one and all following it (Manual)
-The entire series can be edited (Automated Flow #6)
-It is possible to end a recurrence by deleting all future occurrences (Automated Flow #6)
-Simple Budget Projections
-A logged in user is able to view their account balance on a given date (Manual)
-A logged in user is able to view their account balance for a given period (Manual)
-If a user has no recurring transactions, the projection is the same as the current balance (Automated Flow #3)
-If a user has no transactions at all, the projection is the default account balance - $0 (Automated Flow #2)
-Simple Goals
-If a user has no recurrent transactions, attempting to input a goal gives them an error informing them that they need recurrent transactions to use this feature (Automated Flow #2)
-A user that does have recurrent transactions, is able to input a goal amount for their account (Manual)
-Users are able to verify that the given goal date is correct based on the recurrent transactions that have been entered (Manual)
+2. Budgets
+    1. Upon registration, a visitor is presented with a screen that shows they have 1 budget that has 1 account and no transactions (Manual)
+    2. Upon logging in, a visitor is presented with a screen showing the same information they last saw when visiting the site
+        1. If a visitor had created no transactions, they would be shown the same screen as in 2.1 (Automated Flow #2)
+        2. If a visitor had created at least 1 transaction, that transaction is still there upon a return visit (Automated Flow #3)
+    3. Simple Transactions (not recurring yet) are able to be added to the default Budget
+        1. Adding a transaction for the current day correctly adds it and displays it to the user (Automated Flow #3)
+        2. Adding a transaction in the past correctly adds it and displays it to the user (Automated Flow #4)
+        3. Adding a future-dated transaction correctly adds it and distinctly displays it to the user (Automated Flow #5)
+        4. Future-dated transactions are able to be deleted (Automated Flow #5)
+3. Recurrent Transactions
+    1. Recurrent transactions are able to be created (Manual)
+    2. Recurrent transactions are able to be created, starting in the future (Automated Flow #6)
+    3. Recurrent transactions can be edited
+        1. A single instance can be edited and removed from the recurrence (Manual)
+        2. A new series can be created by editing one and all following it (Manual)
+        3. The entire series can be edited (Automated Flow #6)
+        4. It is possible to end a recurrence by deleting all future occurrences (Automated Flow #6)
+4. Simple Budget Projections
+    1. A logged in user is able to view their account balance on a given date (Manual)
+    2. A logged in user is able to view their account balance for a given period (Manual)
+    3. If a user has no recurring transactions, the projection is the same as the current balance (Automated Flow #3)
+    4. If a user has no transactions at all, the projection is the default account balance - $0 (Automated Flow #2)
+5. Simple Goals
+    1. If a user has no recurrent transactions, attempting to input a goal gives them an error informing them that they need recurrent transactions to use this feature (Automated Flow #2)
+    2. A user that does have recurrent transactions, is able to input a goal amount for their account (Manual)
+        1. Users are able to verify that the given goal date is correct based on the recurrent transactions that have been entered (Manual)
