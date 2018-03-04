@@ -29,20 +29,22 @@ Our main environment for our target users and therefore our developers is the Go
 ## Test Schedule
 As displayed in the graphic below, the majority of our testing will be manual, until about halfway through March when we anticipate having a couple of the user flows working and able to set up automated testing for them. At that point, we will focus on keeping those automated tests passing, as if they start failing it would indicate we broke something that was previously working.
 
+![](https://github.com/gzapata90/budgetProjectionApp/blob/master/test-schedule.png)
+
 Also indicated are the major milestones, namely the first user acceptance test towards the end of March and the anticipated completion of the first version of the MVP. Once that is completed, we should have automated tests for all the required flows that spawn from our requirements document, and be able to confidently user test the product for further improvements. 
 
 ## Test Specification
 In this section, we will list all the main requirements from the requirements document and how the tests outlined previously will verify that requirement is met. The typical format will be:
 1. Major Requirement (From Requirements document, for more details on it view that document)
 1. 1. Verification Point/User Story (Manual)
-1. 1. Verification Point/User Story (Automated Flow #X)
-Verification Point…
+1. 2. Verification Point/User Story (Automated Flow #X)
+1. 3. Verification Point…
 All tests described as part of Automated Flows will be run manually until there is enough working pieces to justify beginning to create the automated tests.
 
 User Registration/Login
-A new visitor is able to register (Manual)
-A previous visitor is able to login (Automated Flow #2+)
-A visitor must be logged in to view anything in the application aside form the login/register screens (Automated Flow #1)
+2. A new visitor is able to register (Manual)
+2. 1. A previous visitor is able to login (Automated Flow #2+)
+2. 2. A visitor must be logged in to view anything in the application aside form the login/register screens (Automated Flow #1)
 Budgets
 Upon registration, a visitor is presented with a screen that shows they have 1 budget that has 1 account and no transactions (Manual)
 Upon logging in, a visitor is presented with a screen showing the same information they last saw when visiting the site
