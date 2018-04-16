@@ -5,7 +5,7 @@
 1. [Architecture & Design Document](https://github.com/gzapata90/budgetProjectionApp/wiki/Architecture-and-Design-Document)
 1. [Test Plan and Specification](https://github.com/gzapata90/budgetProjectionApp/wiki/Test-Plan-and-Specification)
 1. [Code Review Performed]()
-1. [Video Report of Project]()
+1. [Video Report of Project](https://drive.google.com/open?id=1kAkoYCcvr7t0N94kesmZhONai79RjT8F)
 
 ## Proposal
 This would be a responsive web app (so it looks well on desktop and mobile browsers) where you create can budgets to see balance projections over time. You can create recurrent transactions for expenses (like rent, phone, utilities, dates, subscriptions, miscellaneous) and income (paycheck, freelancing, gifts) -- the user can define all the categories. You can also create multiple accounts to which the transactions will count against (checking, savings, credit card, etc). There are different calendar-like views to easily see the transaction flow of your accounts: week, month, year, and agenda.
